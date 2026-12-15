@@ -1,44 +1,47 @@
-👋 Hey, I'm Andre!
-💻 Information Systems Student | BDR at NewSun Energy
+<p align="center">
+  <img src="titulo-animado.svg" alt="Olá, eu sou o André" width="760">
+</p>
 
-Welcome to my GitHub profile!
+<p align="center">
+  <img src="banner.svg" alt="André Marques, Sistemas de Informação e BDR na NewSun Energy" width="100%">
+</p>
 
-I'm an Information Systems student at UNIP, passionate about technology, learning and discovering how things work.
+## Sobre mim
 
-Currently, I work as a Business Development Representative (BDR) at NewSun Energy, where I develop skills in communication, business strategy and relationship building.
+Estudo **Sistemas de Informação na UNIP** e trabalho como **BDR na NewSun Energy**, unindo tecnologia, comunicação e estratégia de negócios.
 
-I'm at the beginning of my programming journey, exploring different technologies and building my knowledge one step at a time.
+Estou no começo da minha jornada em programação, explorando tecnologias diferentes e construindo conhecimento um passo de cada vez.
 
-🚀 Technologies I've Explored
+## Tecnologias que venho explorando
 
-Some technologies I've had the opportunity to study and experiment with:
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" height="42">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin" height="42">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" height="42">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" height="42">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" height="42">
+</p>
 
-🐍 Python
-☕ Kotlin
-🌐 HTML & CSS
-⚙️ C
+## No que estou focando
 
-I'm still developing my skills and looking forward to learning more!
+- Fortalecer os fundamentos de programação
+- Desenvolver meus primeiros projetos pessoais
+- Explorar desenvolvimento de software e tecnologia
+- Conectar conhecimento de negócios com tecnologia
+- Me tornar um profissional melhor a cada dia
 
-🎯 What I'm Working Towards
-Improving my programming fundamentals.
-Developing my first personal projects.
-Exploring software development and technology.
-Connecting business knowledge with technology.
-Becoming a better professional every day.
-🎮 A Little About Me
+## Minhas contribuições
 
-When I'm not studying or working, you'll probably find me:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andremarquesdasilva2023-sudo/andremarquesdasilva2023-sudo/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/andremarquesdasilva2023-sudo/andremarquesdasilva2023-sudo/output/pacman-contribution-graph.svg">
+  <img alt="Gráfico de contribuições em estilo Pac-Man" src="https://raw.githubusercontent.com/andremarquesdasilva2023-sudo/andremarquesdasilva2023-sudo/output/pacman-contribution-graph.svg">
+</picture>
 
-🚴 Riding my bike.
-🏊 Swimming.
-🎮 Playing video games.
-🍝 Enjoying some good Italian food.
-🐟 Eating fish and discovering new dishes.
-💡 My Philosophy
+## Um pouco sobre mim
 
-"You don't have to know everything to get started. You just have to be willing to learn."
+Quando não estou estudando ou trabalhando, provavelmente estou andando de bicicleta, nadando, jogando videogame ou aproveitando uma boa comida italiana.
 
-I'm here to learn, experiment, make mistakes and grow.
+> "Você não precisa saber tudo para começar. Só precisa estar disposto a aprender."
 
-Thanks for stopping by! 👨‍💻
+Estou aqui para aprender, experimentar, errar e crescer. Obrigado pela visita!
